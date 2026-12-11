@@ -8,3 +8,4 @@
 LOADED='profile'
 
 [ -f ${HOME}/.ael/.aelcore ] && . ${HOME}/.ael/.aelcore
+[ -f ${HOME}/.config/ael/aelcore ] && . ${HOME}/.config/ael/aelcore

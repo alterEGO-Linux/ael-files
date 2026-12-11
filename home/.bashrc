@@ -16,3 +16,6 @@ LOADED='bashrc'
 
   [ -r /usr/share/bash-completion/bash_completion ]                           \
   && . /usr/share/bash-completion/bash_completion
+
+
+[ -f ${HOME}/.config/ael/aelcore ] && . ${HOME}/.config/ael/aelcore

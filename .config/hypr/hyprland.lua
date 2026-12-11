@@ -1,19 +1,14 @@
 -- ----------------------------------------------------------------------------
--- [+] INFO
+-- hyprland.lua - Hyprland Lua configuration.
 -- ----------------------------------------------------------------------------
--- [/ael-files/config/hypr/hyprland.lua]
--- 
--- Author      : Pascal Malouin (https://github.com/alterEGO-Linux)
--- Created     : 2026-05-13 07:45:12 UTC
--- Updated     : 2026-09-22 20:08:43 UTC
--- Description : Hyprland Lua configuration.
--- ----------------------------------------------------------------------------
+-- author      : Pascal Malouin (https://github.com/EGOUID0)
+-- created     : 2026-05-13 07:45:12 UTC
 
 -- Picture-in-picture module.
 require("picture_in_picture")
 
 -- ----------------------------------------------------------------------------
--- [+] DEFAULT APPLICATIONS
+-- ** DEFAULT APPLICATIONS                                                   **
 -- ----------------------------------------------------------------------------
 
 local TERMINAL = "alacritty"
@@ -257,16 +252,16 @@ hl.bind(mainMod .. " + mouse:272", hl.dsp.window.drag(), { mouse = true })
 hl.bind(mainMod .. " + mouse:273", hl.dsp.window.resize(), { mouse = true })
 
 -- ----------------------------------------------------------------------------
--- [+] KEYBINDING: APPLICATIONS
+-- ** KEYBINDING: APPLICATIONS                                               **
 -- ----------------------------------------------------------------------------
 
 -- {ael-bar} reload -> WIN+CTRL+B
 hl.bind(mainMod .. " + CTRL + B", hl.dsp.exec_cmd("quickshell -c ael-bar kill; quickshell -c ael-bar"))
 
--- [+] ael-menu
+-- ( ael-menu ) -> MAIN+M
 hl.bind(mainMod .. " + M", hl.dsp.exec_cmd('alacritty -t "ael-menu" -e "ael-menu"'))
 
--- [+] file manager
+-- ( file manager ) -> MAIN+E
 hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(FILE_MANAGER))
 
 -- [+] screenshots
